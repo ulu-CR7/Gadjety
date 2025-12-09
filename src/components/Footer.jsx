@@ -14,14 +14,12 @@ export default function Footer() {
 
   return (
     <>
-      {/* Desktop / tablet footer (как у тебя было) */}
       <footer className="hidden md:block bg-gray-100 py-8 md:py-10 mt-12 md:mt-20 border-t border-gray-200">
         <div className="max-w-7xl mx-auto px-4 md:px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
-          {/* Логотип и соцсети */}
           <div>
             <h2 className="text-xl md:text-2xl text-gray-800 mb-3 flex font-bold items-center">
               <img src={logo} alt="" className="mr-2 md:mr-3 w-6 h-6 md:w-8 md:h-8" />
-              Behoof
+              Gadgety
             </h2>
             <p className="text-gray-500 mb-3 text-sm md:text-base">Мы в соц сетях</p>
             <div className="flex space-x-3 md:space-x-4 text-gray-600 text-lg md:text-xl">
@@ -32,8 +30,6 @@ export default function Footer() {
               <a href="#" className="hover:text-red-500 transition-colors"><FaFacebook /></a>
             </div>
           </div>
-
-          {/* Пользователю */}
           <div>
             <h3 className="font-semibold text-gray-800 mb-3 text-sm md:text-base">Пользователю</h3>
             <ul className="space-y-2 text-gray-500 text-sm md:text-base">
@@ -45,7 +41,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Популярные категории */}
           <div>
             <h3 className="font-semibold text-gray-800 mb-3 text-sm md:text-base">Популярные категории</h3>
             <ul className="space-y-2 text-gray-500 text-sm md:text-base">
@@ -57,7 +52,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Команда */}
           <div>
             <h3 className="font-semibold text-gray-800 mb-3 text-sm md:text-base">Команда Behoof</h3>
             <ul className="space-y-2 text-gray-500 text-sm md:text-base">
@@ -72,7 +66,6 @@ export default function Footer() {
         </div>
       </footer>
 
-      {/* Mobile fixed bottom nav (как на макете) */}
       <nav className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-gray-200">
         <div className="max-w-3xl mx-auto px-4">
           <div className="flex justify-between items-center py-2">
@@ -94,21 +87,21 @@ export default function Footer() {
               <svg className="w-6 h-6 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4.318 6.318a4.5 4.5 0 006.364 6.364L12 20.364l1.318-1.682a4.5 4.5 0 006.364-6.364" />
               </svg>
-              <span className="text-xs">Избранное</span>
+              <span className="text-xs">Izbrannoe</span>
             </button>
 
             <button onClick={() => navigate("/compare")} className="flex flex-col items-center text-sm text-gray-600">
               <svg className="w-6 h-6 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6" />
               </svg>
-              <span className="text-xs">Сравнение</span>
+              <span className="text-xs">Sravntnie</span>
             </button>
 
             <button onClick={() => navigate("/profile")} className="flex flex-col items-center text-sm text-gray-600">
               <svg className="w-6 h-6 mb-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
               </svg>
-              <span className="text-xs">Профиль</span>
+              <span className="text-xs">Profil</span>
             </button>
           </div>
         </div>
